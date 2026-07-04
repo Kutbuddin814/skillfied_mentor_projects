@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* High-End Glassmorphic Anchor Shell Blueprint */
+.navbar-container {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+  z-index: 1000;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.navbar-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 14px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+  box-sizing: border-box;
+}
+
+/* Vector Identity Branding Modules */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-logo-wrapper {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  color: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+.brand-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+}
+
+/* Unified Platform Action Bar Ecosystem */
+.navbar-actions-panel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.action-slot-wrapper {
+  display: flex;
+  align-items: center;
+  margin-right: 4px;
+}
+
+/* Base Abstract Standard Class for Action Routes */
+.nav-action-link,
+.nav-action-btn {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+}
+
+/* Primary Form Action Trigger Override (CTA) */
+.primary-cta-btn {
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.15);
+}
+
+.primary-cta-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.25);
+}
+
+/* System Authorization Privilege Links */
+.privilege-admin-btn {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #dcfce7;
+}
+
+.privilege-admin-btn:hover {
+  background: #16a34a;
+  color: #ffffff;
+  border-color: transparent;
+}
+
+/* Unified Profile Identity Wrapper */
+.identity-profile-btn {
+  background: #f8fafc;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+  padding: 8px 14px 8px 8px;
+}
+
+.nav-avatar-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.identity-profile-btn:hover {
+  border-color: #cbd5e1;
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+/* Secure Destructive Termination Controls */
+.destructive-logout-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.destructive-logout-btn:hover {
+  background: #fff5f5;
+  color: #ef4444;
+}
+
+/* Active Class Highlight Modules */
+.profile-active { border-color: #4f46e5 !important; color: #4f46e5 !important; }
+.admin-active { background: #16a34a !important; color: #ffffff !important; }
+
+/* Responsive Fluid Breakpoint Pipeline Engine */
+@media (max-width: 900px) {
+  .navbar-container {
+    position: relative;
+    backdrop-filter: none;
+    background: #ffffff;
+  }
+  
+  .navbar-inner {
+    height: auto;
+    flex-direction: column;
+    padding: 20px;
+    gap: 18px;
+  }
+  
+  .navbar-actions-panel {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar-inner {
+    padding: 16px 12px;
+  }
+  
+  .navbar-actions-panel {
+    gap: 8px;
+  }
+
+  .nav-action-link,
+  .nav-action-btn {
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+  
+  .nav-profile-name {
+    display: none; /* Strip out plain text layout items to preserve inline room */
+  }
+  
+  .identity-profile-btn {
+    padding: 6px;
+  }
+}

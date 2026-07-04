@@ -1,0 +1,32 @@
+@import "./Login.css";
+
+/* Green Overrides specifically matching Register Page aesthetics */
+.login-icon {
+  background: #f0fdf4;
+}
+
+.input-box.focused {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.15);
+}
+
+.login-btn {
+  background: #16a34a;
+}
+
+.login-btn:hover {
+  background: #15803d;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+}
+
+.animated-link {
+  color: #16a34a;
+}
+
+.animated-link::after {
+  background-color: #16a34a;
+}
+
+.animated-link:hover {
+  color: #15803d;
+}

@@ -1,0 +1,321 @@
+/* Core Terminal Auth Layout Tokens */
+:root {
+  --auth-bg: #0a0c10;
+  --auth-panel: #11141a;
+  --auth-panel-elevated: #161b22;
+  --auth-border: #21262d;
+  --auth-border-active: #30363d;
+  --auth-text: #f0f6fc;
+  --auth-muted: #8b949e;
+  
+  --accent-blue: #2f81f7;
+  --accent-blue-glow: rgba(47, 129, 247, 0.15);
+  --accent-green: #2ea043;
+  --accent-green-glow: rgba(46, 160, 67, 0.15);
+  --accent-red: #f85149;
+  --accent-red-glow: rgba(248, 81, 73, 0.15);
+  
+  --font-mono: 'SFMono-Regular', Consolas, Menlo, monospace;
+}
+
+/* Master Container */
+.login-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--auth-bg);
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Auth Module Card Container */
+.login-card {
+  background: var(--auth-panel);
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--auth-border);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  animation: moduleFadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  box-sizing: border-box;
+}
+
+.card-submitting {
+  transform: scale(0.98);
+  opacity: 0.75;
+}
+
+/* Header Text Blocks */
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--auth-panel-elevated);
+  border: 1px solid var(--auth-border);
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 16px auto;
+}
+
+.login-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--auth-text);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.login-subtitle {
+  color: var(--auth-muted);
+  margin-top: 6px;
+  font-size: 13.5px;
+}
+
+/* Input Form Structuring */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--auth-muted);
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+/* Input Box Styling */
+.input-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--auth-border);
+  border-radius: 6px;
+  padding: 0 14px;
+  background: var(--auth-bg);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px 10px;
+  background: transparent;
+  font-size: 14px;
+  color: var(--auth-text);
+}
+
+.input-box input::placeholder {
+  color: #484f58;
+}
+
+/* Focus States Setup */
+.input-box.focused {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px var(--accent-blue-glow);
+  background: var(--auth-bg);
+}
+
+.icon-transition {
+  transition: color 0.2s ease;
+}
+
+/* Dynamic Error States */
+.invalid-field {
+  border-color: var(--accent-red) !important;
+  background-color: var(--auth-bg) !important;
+}
+
+.invalid-field.focused {
+  box-shadow: 0 0 0 3px var(--accent-red-glow) !important;
+}
+
+/* Form Submission Actions */
+.login-btn {
+  background: var(--auth-text);
+  color: var(--auth-bg);
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s, transform 0.1s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-btn:hover:not(:disabled) {
+  opacity: 0.95;
+}
+
+.login-btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.login-btn:disabled {
+  cursor: not-allowed;
+  background: var(--auth-panel-elevated);
+  border: 1px solid var(--auth-border);
+  color: var(--auth-muted);
+}
+
+.btn-content-spinner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.spinner {
+  animation: loopRotate 0.8s linear infinite;
+}
+
+/* Context Footers */
+.login-footer {
+  text-align: center;
+  color: var(--auth-muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.animated-link {
+  color: var(--accent-blue);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: color 0.15s ease;
+}
+
+.animated-link:hover {
+  color: var(--auth-text);
+  text-decoration: underline;
+}
+
+/* Real-time Requirement Verification Checklist Grid */
+.password-checklist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 12px;
+  background: var(--auth-panel-elevated);
+  border-radius: 6px;
+  border: 1px dashed var(--auth-border);
+  animation: moduleFadeIn 0.25s ease forwards;
+}
+
+.password-checklist span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: color 0.15s ease;
+}
+
+.password-checklist span.invalid {
+  color: #484f58;
+}
+
+.password-checklist span.valid {
+  color: var(--accent-green);
+}
+
+/* Dynamic Floating Notification Bars */
+.snackbar {
+  position: fixed;
+  top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 500;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  animation: snackbarDrop 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.snackbar.success {
+  background: var(--auth-panel);
+  color: var(--accent-green);
+  border: 1px solid var(--accent-green);
+}
+
+.snackbar.error {
+  background: var(--auth-panel);
+  color: var(--accent-red);
+  border: 1px solid var(--accent-red);
+  animation: snackbarDrop 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards, containerShake 0.4s ease 0.3s;
+}
+
+/* Micro Interaction Engines */
+@keyframes moduleFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes snackbarDrop {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes loopRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes containerShake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-4px); }
+  40%, 80% { transform: translateX(4px); }
+}
+
+@keyframes elasticPop {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop {
+  animation: elasticPop 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+/* Override Browser Autofill Injection styling */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  /* Inserts a massive inset shadow matching your var(--auth-bg) to hide the default white/blue background */
+  -webkit-box-shadow: 0 0 0 1000px var(--auth-bg) inset !important;
+  
+  /* Forces the text color to match your design tokens */
+  -webkit-text-fill-color: var(--auth-text) !important;
+  
+  /* Smooth transition for when the text color switches */
+  transition: background-color 5000s ease-in-out 0s;
+}

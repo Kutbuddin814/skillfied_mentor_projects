@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* Shell Context Framework */
+.profile-page-wrapper {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.profile-container {
+  width: 92%;
+  max-width: 1240px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Premium Left Panel Layout Card Architecture */
+.profile-card {
+  background: #ffffff;
+  padding: 40px 24px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 10px 30px -5px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-avatar-wrapper {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  margin: 0 auto 20px auto;
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 38px;
+  font-weight: 700;
+  box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.4);
+  position: relative;
+  z-index: 2;
+}
+
+.avatar-glow-ring {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+  opacity: 0.15;
+  z-index: 1;
+}
+
+.user-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin: 0 0 6px 0;
+}
+
+.user-email {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.profile-divider {
+  border: 0;
+  height: 1px;
+  background: #f1f5f9;
+  margin: 28px 0;
+}
+
+/* Redesigned Metric Micro-Badges */
+.profile-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #f8fafc;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.stat-item:hover {
+  transform: translateX(4px);
+  background: #f1f5f9;
+}
+
+.stat-icon-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.blue-badge { background: #eff6ff; color: #2563eb; }
+.gold-badge { background: #fefce8; color: #ca8a04; }
+.purple-badge { background: #faf5ff; color: #9333ea; }
+
+.stat-text-meta h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.stat-text-meta span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* Right Content Main Stream Layout Component */
+.my-threads {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 10px 30px -5px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.section-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.thread-count-pill {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.threads-feed-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Individual Content Cards Micro-Interactions */
+.profile-thread-card {
+  padding: 24px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.profile-thread-card:hover {
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.06);
+}
+
+.thread-title-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.thread-title-area h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.4;
+  transition: color 0.2s ease;
+}
+
+.profile-thread-card:hover .thread-title-area h3 {
+  color: #4f46e5;
+}
+
+.thread-arrow-link {
+  color: #94a3b8;
+  transform: translateX(-4px);
+  opacity: 0;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.profile-thread-card:hover .thread-arrow-link {
+  transform: translateX(0);
+  opacity: 1;
+  color: #4f46e5;
+}
+
+.profile-thread-card p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Modern Pill Badges inside items */
+.profile-thread-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-metric-group {
+  display: flex;
+  gap: 12px;
+}
+
+.metric-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.category-pill {
+  background: #f0fdf4;
+  border-color: #dcfce7;
+  color: #16a34a;
+  text-transform: capitalize;
+}
+
+/* Empty State Handling Context */
+.empty-threads-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #94a3b8;
+}
+
+.empty-icon {
+  margin-bottom: 16px;
+  stroke-width: 1.5;
+  color: #cbd5e1;
+}
+
+.empty-threads-state p {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Native Performance-Driven Shimmer Loader Framework */
+.skeleton-active .skeleton-box {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmerLoader 1.5s infinite linear;
+  border: none;
+  min-height: 400px;
+}
+
+@keyframes shimmerLoader {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Responsive Fluid Layout Engine Breakpoints */
+@media (max-width: 960px) {
+  .profile-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 24px auto;
+  }
+  .my-threads {
+    padding: 24px;
+  }
+}

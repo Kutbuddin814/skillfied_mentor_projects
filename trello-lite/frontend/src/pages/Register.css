@@ -1,0 +1,15 @@
+@import "./Login.css";
+
+/* Targeted color mutations updating Register fields to green accents */
+.input-box.focused {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 0 3px var(--accent-green-glow);
+}
+
+.animated-link {
+  color: var(--accent-green);
+}
+
+.animated-link:hover {
+  color: var(--auth-text);
+}

@@ -1,0 +1,278 @@
+/* Core Structural Navigation Header Tokens Configuration */
+:root {
+  --nav-bg: rgba(18, 24, 36, 0.85);
+  --nav-bg-solid: #121824;
+  --nav-surface-elevated: #1a2333;
+  --nav-border: #222f47;
+  --nav-text-primary: #f8fafc;
+  --nav-text-secondary: #94a3b8;
+  
+  --nav-accent-emerald: #10b981;
+  --nav-accent-danger: #ef4444;
+  --nav-accent-danger-hover: #dc2626;
+  
+  --nav-transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Master Fixed Outer Navbar Header Frame Block */
+.global-navbar-frame {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--nav-border);
+  z-index: 5000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Internal Layout Row Boundaries Centered Metrics Wrapper */
+.navbar-inner-wrapper {
+  max-width: 1400px;
+  height: 64px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+/* Branding Content Nodes Alignment */
+.brand-anchor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--nav-text-primary);
+  transition: opacity 0.2s ease;
+  z-index: 5100;
+}
+
+.brand-anchor:hover {
+  opacity: 0.9;
+}
+
+.brand-logo-icon {
+  width: 32px;
+  height: 32px;
+  background-color: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 8px;
+  color: var(--nav-accent-emerald);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-string-title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+/* Navigation System Link Containers Clusters Matrix */
+.nav-links-cluster-outer {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex: 1;
+  justify-content: space-between;
+  margin-left: 48px;
+}
+
+.nav-navigation-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Single System Navigation Route Anchor Parameters */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--nav-text-secondary);
+  text-decoration: none;
+  padding: 6px 0;
+  position: relative;
+  transition: color 0.15s ease;
+}
+
+.nav-link:hover {
+  color: var(--nav-text-primary);
+}
+
+/* Modern Sliding Focus Underline Active Toggles States Modifiers */
+.nav-link.active {
+  color: var(--nav-text-primary);
+  font-weight: 600;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--nav-accent-emerald);
+  border-radius: 2px;
+}
+
+/* Integrated Micro-Badge Counters Elements Row indicators */
+.cart-link-content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-cart-counter-badge {
+  background-color: var(--nav-accent-emerald);
+  color: #042f1a;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: monospace;
+  padding: 1px 6px;
+  border-radius: 10px;
+  min-width: 12px;
+  text-align: center;
+}
+
+/* Administration Access State Boundary Tag Badge */
+.navbar-context-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.indicator-role-admin {
+  background-color: rgba(59, 130, 246, 0.06);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+/* Destructive Termination Layout Command Actions Buttons */
+.navbar-logout-action-btn {
+  background-color: transparent;
+  border: 1px solid var(--nav-border);
+  outline: none;
+  color: var(--nav-text-secondary);
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.navbar-logout-action-btn:hover {
+  background-color: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+}
+
+/* Responsive Component Toggle Mobile Action Buttons triggers */
+.mobile-menu-toggle-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--nav-text-primary);
+  cursor: pointer;
+  padding: 6px;
+  z-index: 5100;
+}
+
+/* Dynamic Hardware Acceleration Animation Hooks */
+.bounce-pop {
+  animation: scaleBounce 0.3s var(--nav-transition-smooth);
+}
+
+@keyframes scaleBounce {
+  0% { transform: scale(0.6); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Media Responsive Query Adaptability Overrides Matrix Layer */
+@media (max-width: 868px) {
+  .navbar-inner-wrapper { padding: 0 20px; }
+  .mobile-menu-toggle-btn { display: flex; }
+  
+  /* Transform links container cluster into full screen block sheet over mobile viewports */
+  .nav-links-cluster-outer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100vh;
+    background-color: var(--nav-bg-solid);
+    margin-left: 0;
+    padding: 100px 32px 40px 32px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 40px;
+    box-sizing: border-box;
+    transform: translateY(-100%);
+    transition: transform 0.4s var(--nav-transition-smooth);
+    opacity: 0;
+  }
+  
+  .mobile-menu-active {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  
+  .nav-navigation-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    width: 100%;
+  }
+  
+  .nav-link {
+    font-size: 16px;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  }
+  
+  .nav-link.active::after {
+    bottom: 0;
+    left: 0;
+    right: auto;
+    width: 4px;
+    height: 100%;
+    border-radius: 0 2px 2px 0;
+  }
+  
+  .navbar-logout-action-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px;
+    font-size: 14px;
+    background-color: rgba(255, 255, 255, 0.02);
+  }
+  
+  .navbar-context-indicator {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 10px;
+  }
+}

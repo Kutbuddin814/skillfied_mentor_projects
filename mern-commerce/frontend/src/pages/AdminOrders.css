@@ -1,0 +1,402 @@
+/* Core Structural Administration Grid Variables Configuration */
+:root {
+  --admin-bg: #070a12;
+  --admin-surface: #0f1420;
+  --admin-surface-elevated: #161f32;
+  --admin-border: #1e293b;
+  --admin-border-focus: #3b82f6;
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #475569;
+  
+  --color-emerald: #10b981;
+  --color-amber: #f59e0b;
+  --color-blue: #3b82f6;
+  --color-purple: #8b5cf6;
+  --color-crimson: #ef4444;
+  
+  --transition-cubic: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Master Dashboard Viewport Container Layer */
+.admin-viewport {
+  min-height: 100vh;
+  background-color: var(--admin-bg);
+  padding: 40px;
+  box-sizing: border-box;
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Core Dashboard Layout Header blocks */
+.admin-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--admin-border);
+  padding-bottom: 28px;
+}
+
+.admin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.admin-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0 0 6px 0;
+  background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.admin-subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Central Execution Synchronizer Actions Buttons overrides */
+.admin-refresh-action-btn {
+  background-color: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  color: var(--text-primary);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.admin-refresh-action-btn:hover:not(:disabled) {
+  background-color: var(--admin-surface-elevated);
+  border-color: var(--text-secondary);
+}
+
+/* Grid Layout Framework Matrix Configuration tracking blocks */
+.admin-logs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 24px;
+}
+
+/* Individual Order Log Document Card Layout Area */
+.admin-order-log-card {
+  background-color: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: transform 0.25s var(--transition-cubic), border-color 0.25s var(--transition-cubic), box-shadow 0.25s var(--transition-cubic);
+}
+
+.admin-order-log-card:hover {
+  border-color: rgba(148, 163, 184, 0.2);
+  box-shadow: 0 12px 30px -15px rgba(0,0,0,0.5);
+}
+
+.log-locked {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Profile Metadata Identity Header block layers */
+.log-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.user-profile-identity-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.avatar-placeholder-node {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: var(--admin-surface-elevated);
+  border: 1px solid var(--admin-border);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-identity-strings {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.customer-name-string {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 2px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.customer-email-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.log-hash-tag {
+  font-family: 'SFMono-Regular', Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  background-color: rgba(10, 14, 23, 0.5);
+  border: 1px solid var(--admin-border);
+  color: var(--text-secondary);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* Multi-Metric Data Boxes Layout area */
+.log-metrics-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.metric-box-node {
+  background-color: rgba(7, 10, 18, 0.4);
+  border: 1px solid rgba(30, 41, 59, 0.6);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metric-box-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.metric-box-value {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.price-text-emphasis {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.status-indicator-inline { font-size: 13px; }
+.text-emerald { color: var(--color-emerald); }
+.text-amber { color: var(--color-amber); }
+
+/* Package Manifest Items Scroll Box area */
+.log-manifest-items-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.manifest-area-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+
+.manifest-items-scroller-box {
+  background-color: rgba(7, 10, 18, 0.2);
+  border: 1px solid var(--admin-border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 90px;
+  overflow-y: auto;
+}
+
+.manifest-items-scroller-box::-webkit-scrollbar { width: 4px; }
+.manifest-items-scroller-box::-webkit-scrollbar-thumb { background: var(--admin-border); border-radius: 2px; }
+
+.manifest-item-line-node {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.item-string-identity { color: var(--text-primary); font-weight: 500; }
+.item-multiplier-tag { font-family: monospace; font-size: 11.5px; color: var(--text-secondary); }
+
+/* Custom Overrides on Dropdown Native Fields */
+.log-card-actions-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--admin-border);
+  padding-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.status-selection-dropdown-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.dropdown-inline-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.admin-native-select-override {
+  background-color: var(--admin-surface-elevated);
+  border: 1px solid var(--admin-border);
+  color: var(--text-primary);
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+  width: 100%;
+  max-width: 160px;
+}
+
+.admin-native-select-override:focus {
+  border-color: var(--admin-border-focus);
+}
+
+/* State Specific Dropdown Highlight Variations */
+.select-theme-pending { border-left: 3px solid var(--color-amber) !important; }
+.select-theme-processing { border-left: 3px solid var(--color-blue) !important; }
+.select-theme-shipped { border-left: 3px solid var(--color-purple) !important; }
+.select-theme-delivered { border-left: 3px solid var(--color-emerald) !important; }
+
+.line-item-loader-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+/* Systemic Status Exception Panel Elements */
+.admin-status-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 24px;
+  border-radius: 14px;
+  background-color: var(--admin-surface);
+  border: 1px dashed var(--admin-border);
+  max-width: 440px;
+  margin: 60px auto;
+}
+
+.panel-error { border-color: var(--color-crimson); color: #fca5a5; }
+.panel-error p { color: var(--text-secondary); font-size: 14px; margin: 12px 0 20px 0; }
+.panel-empty h3 { font-size: 18px; margin: 16px 0 6px 0; }
+.panel-empty p { font-size: 13.5px; color: var(--text-secondary); margin: 0; }
+
+.retry-action-btn {
+  background-color: var(--admin-surface-elevated);
+  border: 1px solid var(--admin-border);
+  color: var(--text-primary);
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Loading Animations Loop Core Sequences */
+.skeleton-admin-card {
+  height: 240px;
+  background-color: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  border-radius: 14px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.skeleton-bar { background-color: var(--admin-surface-elevated); border-radius: 4px; margin-bottom: 12px; }
+.skeleton-bar.title { width: 45%; height: 18px; }
+.skeleton-bar.text { width: 65%; height: 12px; margin-bottom: 24px; }
+.skeleton-grid-placeholder { width: 100%; height: 80px; background-color: var(--admin-surface-elevated); border-radius: 8px; }
+
+.flash-pulse { animation: pulseState 1.6s ease-in-out infinite; }
+.spin-loop { animation: loopSequence 1s linear infinite; }
+
+@keyframes pulseState {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; background-color: #1e293b; }
+}
+
+@keyframes loopSequence {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Layout Media Breakpoint Query Constraints */
+@media (max-width: 640px) {
+  .admin-viewport { padding: 24px; }
+  .admin-dashboard-header { flex-direction: column; align-items: flex-start; }
+  .admin-logs-grid { grid-template-columns: 1fr; }
+  .admin-refresh-action-btn { width: 100%; justify-content: center; }
+  .log-card-actions-footer { flex-direction: column; align-items: flex-start; }
+  .admin-native-select-override { max-width: 100%; }
+}

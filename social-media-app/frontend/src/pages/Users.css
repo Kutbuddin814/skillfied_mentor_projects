@@ -1,0 +1,133 @@
+/* Custom Header Grid Matrix with search placeholders */
+.x-explore-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.x-search-pill-bar {
+  display: flex;
+  align-items: center;
+  background-color: #202327;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.x-search-pill-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e7e9ea;
+  font-size: 14px;
+  width: 100%;
+}
+
+.x-search-pill-bar input::placeholder {
+  color: #71767b;
+}
+
+/* User Structural Wrapper Arrays */
+.x-users-directory-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.x-directory-user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #2f3336;
+  gap: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.x-directory-user-card:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.x-user-card-identity {
+  display: flex;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.x-user-meta-stack {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.x-user-title-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.x-user-card-bio {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: #71767b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Premium Interactive Follow/Unfollow Button Framework */
+.x-follow-toggle-btn {
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+  height: 36px;
+  box-sizing: border-box;
+}
+
+/* State A: Actionable Unfollowed State */
+.x-follow-toggle-btn.follow-state {
+  background-color: #eff3f4;
+  color: #0f1419;
+}
+
+.x-follow-toggle-btn.follow-state:hover {
+  background-color: #d7dbdc;
+}
+
+/* State B: Active Following State */
+.x-follow-toggle-btn.following-state {
+  background-color: transparent;
+  color: #e7e9ea;
+  border: 1px solid #536471;
+}
+
+/* Hide components out of context boundaries */
+.x-follow-toggle-btn.following-state .btn-label-hover {
+  display: none;
+}
+
+/* High-Tier Hover Mutations (Following transitions to Actionable Unfollow state) */
+.x-follow-toggle-btn.following-state:hover {
+  background-color: rgba(244, 33, 46, 0.1);
+  color: #f4212e;
+  border-color: rgba(244, 33, 46, 0.3);
+}
+
+.x-follow-toggle-btn.following-state:hover .btn-label-default {
+  display: none;
+}
+
+.x-follow-toggle-btn.following-state:hover .btn-label-hover {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

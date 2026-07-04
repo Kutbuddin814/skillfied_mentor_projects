@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* Shell Context Alignment Canvas */
+.notification-bell-root {
+  position: relative;
+  display: inline-flex;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Luxury Dynamic Trigger Base Control */
+.bell-action-trigger {
+  border: 1px solid transparent;
+  background: transparent;
+  color: #64748b;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bell-action-trigger:hover,
+.bell-action-trigger.trigger-active {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* High-Visibility Micro Badging Stack */
+.badge-shield {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: #ef4444;
+  color: #ffffff;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  border: 2px solid #ffffff; /* Visual cutout barrier matching parent header bars */
+  z-index: 2;
+}
+
+.badge-count-value {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Radial Hardware-Accelerated Ping Halo Rings */
+.badge-ping-ring {
+  position: absolute;
+  inset: -2px;
+  border-radius: 20px;
+  border: 1.5px solid #ef4444;
+  opacity: 0;
+  animation: badgePulseSweep 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Luxury Dropdown Container Card Architecture */
+.notifications-overlay-card {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 12px);
+  width: 360px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.12),
+              0 1px 3px rgba(0, 0, 0, 0.02);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.overlay-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.header-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-title-wrapper h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.unread-counter-pill {
+  background: #fef2f2;
+  color: #ef4444;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.mark-all-read-btn {
+  background: transparent;
+  border: none;
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.mark-all-read-btn:hover {
+  background: #f5f3ff;
+}
+
+/* Viewport Scroll Engine Constraints */
+.notification-stream-viewport {
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.notifications-list-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Stream Node Layout Logic */
+.stream-item-node {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f8fafc;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  gap: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.stream-item-node:last-child {
+  border-bottom: none;
+}
+
+.stream-item-node:hover {
+  background-color: #f8fafc;
+}
+
+/* Semantic Unread Left Borders Replacement Indicators */
+.node-unread {
+  background-color: rgba(245, 243, 255, 0.3);
+}
+
+.unread-indicator-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #4f46e5;
+  border-radius: 50%;
+  position: absolute;
+  left: 8px;
+  top: 24px;
+}
+
+.node-content-wrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.node-author-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.node-sender-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.sparkle-icon {
+  color: #a78bfa;
+}
+
+.node-message-paragraph {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0;
+  word-wrap: break-word;
+}
+
+.node-read .node-sender-name {
+  color: #475569;
+}
+
+.node-read .node-message-paragraph {
+  color: #64748b;
+}
+
+/* High-End Blank Core Feed Configurations */
+.empty-stream-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: #94a3b8;
+}
+
+.empty-bell-graphic {
+  width: 56px;
+  height: 56px;
+  background: #f8fafc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+  color: #cbd5e1;
+}
+
+.empty-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+  margin: 0 0 4px 0;
+}
+
+.empty-subtitle {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+/* Micro Animations Keyframe Modules */
+@keyframes badgePulseSweep {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@keyframes dropInOverlay {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-drop-in {
+  animation: dropInOverlay 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

@@ -1,0 +1,59 @@
+@import "./Login.css";
+
+/* Green Theme Tweaks for Register Actions */
+.brand-logo-wrapper.register-logo {
+  background: rgba(0, 186, 124, 0.1);
+}
+
+.auth-tab-btn.active.green-theme {
+  background: #00ba7c;
+  color: #ffffff;
+}
+
+/* Input Focus States switching from Blue to Green accents */
+.x-input-wrapper.focused.green-focus {
+  border-color: #00ba7c;
+  box-shadow: 0 0 0 1px #00ba7c;
+}
+
+.x-input-wrapper.focused.green-focus label {
+  color: #00ba7c;
+}
+
+/* Button UI adaptations */
+.x-action-btn.green-btn { 
+  background-color: #00ba7c; 
+  color: #ffffff; 
+}
+
+.x-action-btn.green-btn:hover:not(:disabled) { 
+  background-color: #00a36c; 
+}
+
+/* Complex Password Verification Checklist Design */
+.x-checklist-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  background: #000000;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #2f3336;
+}
+
+.x-checklist-item {
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.x-checklist-item.unmet { 
+  color: #71767b; 
+}
+
+.x-checklist-item.met { 
+  color: #00ba7c; 
+  font-weight: 600; 
+}

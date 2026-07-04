@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* Reset and Core Layout Canvas */
+.login-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0f19;
+  padding: 24px;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Luxury Glowing Background Art */
+.bg-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.25;
+  z-index: 1;
+  pointer-events: none;
+}
+.blob-1 {
+  background: radial-gradient(circle, #4f46e5 0%, transparent 70%);
+  top: -10%;
+  left: -10%;
+  animation: floatOrb 12s ease-in-out infinite alternate;
+}
+.blob-2 {
+  background: radial-gradient(circle, #06b6d4 0%, transparent 70%);
+  bottom: -10%;
+  right: -10%;
+  animation: floatOrb 12s ease-in-out infinite alternate-reverse;
+}
+
+/* Glassmorphism Protection Layer */
+.bg-blur-overlay {
+  position: absolute;
+  inset: 0;
+  backdrop-filter: space-shadow(4px);
+  background: rgba(11, 15, 25, 0.4);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* High-End Card Platform */
+.login-card {
+  background: rgba(255, 255, 255, 0.98);
+  width: 100%;
+  max-width: 440px;
+  padding: 48px 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.3),
+              inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  z-index: 3;
+  animation: elegantFadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+  box-sizing: border-box;
+}
+
+.card-submitting {
+  transform: scale(0.985);
+  opacity: 0.95;
+}
+
+/* Header Text Architectures */
+.login-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+  margin: 0 0 8px 0;
+}
+
+.login-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Form Structural Ecosystem */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Completely Reworked Adaptive Inputs */
+.input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 0 16px;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 18px 0 14px 12px;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  box-sizing: border-box;
+}
+
+.input-icon {
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+/* Intelligent Floating Label Engine */
+.floating-label {
+  position: absolute;
+  left: 46px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 15px;
+  font-weight: 500;
+  color: #94a3b8;
+  pointer-events: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Active Class States driving UX animations */
+.input-box.focused {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.input-group.has-value .floating-label,
+.input-box.focused .floating-label {
+  top: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #4f46e5;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Error State UI Refinements */
+.invalid-field {
+  border-color: #ef4444 !important;
+  background-color: #fffafb !important;
+}
+
+.invalid-field.focused {
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12) !important;
+}
+
+.input-group.has-value .invalid-field ~ .floating-label {
+  color: #ef4444 !important;
+}
+
+/* Micro Utilities */
+.password-toggle-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+.password-toggle-btn:hover {
+  background: #f1f5f9;
+}
+
+.caps-lock-warning {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #ea580c;
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 6px;
+  margin-left: 4px;
+  animation: elegantFadeIn 0.2s ease forwards;
+}
+
+/* High Performance CTA Interactive Button */
+.login-btn {
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+  transition: all 0.2s ease;
+}
+
+.login-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.4);
+}
+
+.login-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.login-btn:disabled {
+  background: #cbd5e1;
+  color: #94a3b8;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-content-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.spinner {
+  animation: rotateSpinner 0.8s linear infinite;
+}
+
+/* Interactive Footer Link Implementations */
+.login-footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.animated-link {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.animated-link:hover {
+  color: #3730a3;
+  text-decoration: underline;
+}
+
+/* Hardware-Accelerated Animation Engines */
+@keyframes elegantFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes rotateSpinner {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes floatOrb {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(40px, 20px) scale(1.05); }
+}

@@ -1,0 +1,85 @@
+/* Inherit base structural architecture rules from your main style matrix */
+@import "./Login.css";
+
+/* Targeted color mutations updating Register brand icons to emerald accents */
+.auth-brand-icon:not(.accent-blue-icon) {
+  background-color: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  color: var(--accent-emerald);
+}
+
+/* Green field interactive emphasis overrides */
+.wrapper-focused.emerald-focus {
+  border-color: var(--accent-emerald);
+  box-shadow: 0 0 0 4px var(--accent-emerald-glow);
+  background-color: var(--bg-primary);
+}
+
+.wrapper-focused.emerald-focus .auth-input-icon {
+  color: var(--accent-emerald);
+}
+
+/* Custom execution modifiers for emerald components */
+.emerald-btn {
+  background-color: var(--accent-emerald);
+  color: #042f1a;
+}
+
+.emerald-btn:hover:not(:disabled) {
+  background-color: var(--accent-emerald-hover);
+}
+
+.emerald-link {
+  color: var(--accent-emerald);
+}
+
+/* Micro-Interaction Security Checklist Grid */
+.security-checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px;
+  background-color: rgba(10, 14, 23, 0.4);
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  animation: slideDown 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.checklist-item .bullet-indicator {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.checklist-item.failed {
+  color: var(--text-muted);
+}
+
+.checklist-item.failed .bullet-indicator {
+  background-color: var(--text-muted);
+}
+
+.checklist-item.passed {
+  color: var(--accent-emerald);
+}
+
+.checklist-item.passed .bullet-indicator {
+  background-color: var(--accent-emerald);
+  transform: scale(1.2);
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-6px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

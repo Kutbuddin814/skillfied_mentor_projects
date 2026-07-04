@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* Shell Canvas Framework Overhauls */
+.create-page-root {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.create-page {
+  width: 100%;
+  padding: 48px 24px;
+  box-sizing: border-box;
+}
+
+/* Luxury Card Editor Design */
+.create-card {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 48px 40px;
+  border-radius: 24px;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02), 0 20px 40px -15px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.create-header {
+  margin-bottom: 36px;
+}
+
+.create-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+  margin: 0 0 8px 0;
+}
+
+.create-header p {
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Premium Adaptive Form Structural Ecosystem */
+.premium-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-row label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Unified Custom Input Container Box Architecture */
+.form-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 0 16px;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-input-container input,
+.form-input-container select {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 16px 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.form-input-container select {
+  cursor: pointer;
+  appearance: none; /* Strip legacy OS select styles */
+}
+
+/* Custom Multiline Variable Form Box */
+.textarea-container {
+  align-items: flex-start;
+  padding: 16px;
+}
+
+.textarea-container textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 180px;
+  line-height: 1.6;
+}
+
+/* Shared Active Highlight Engine States */
+.form-input-container.focused {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+/* Micro Elements: Character Counter */
+.char-counter {
+  font-size: 11px;
+  font-weight: 600;
+  color: #94a3b8;
+  align-self: flex-end;
+  margin-bottom: 12px;
+  margin-left: 12px;
+  user-select: none;
+}
+
+/* Tag Pill Visualization Pipeline Matrix */
+.tags-visualizer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 4px;
+}
+
+.interactive-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  animation: scaleInTag 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.interactive-tag-pill button {
+  background: transparent;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  color: #7c3aed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.interactive-tag-pill button:hover {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+/* Primary Execution Layout Bar Actions */
+.form-actions-bar {
+  margin-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 28px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submit-thread-btn {
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  color: #ffffff;
+  border: none;
+  padding: 16px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.25);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.submit-thread-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.35);
+}
+
+.submit-thread-btn:disabled {
+  background: #cbd5e1;
+  color: #94a3b8;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-spinner-layout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spinner {
+  animation: spinHorizontal 0.8s linear infinite;
+}
+
+/* Keyframe Core Animations */
+@keyframes spinHorizontal {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes scaleInTag {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUpCard {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slideUpCard 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Media Breakpoint Adjusters */
+@media (max-width: 640px) {
+  .create-card {
+    padding: 32px 20px;
+  }
+}

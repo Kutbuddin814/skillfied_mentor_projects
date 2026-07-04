@@ -1,0 +1,98 @@
+@import "./Login.css";
+
+/* Dynamic Registration Color Engine Overrides */
+.blob-register-1 {
+  background: radial-gradient(circle, #059669 0%, transparent 70%);
+  top: -10%;
+  right: -10%;
+  animation: floatOrb 14s ease-in-out infinite alternate;
+}
+
+.blob-register-2 {
+  background: radial-gradient(circle, #10b981 0%, transparent 70%);
+  bottom: -15%;
+  left: -5%;
+  animation: floatOrb 14s ease-in-out infinite alternate-reverse;
+}
+
+.register-card {
+  max-width: 460px; /* Slightly broader spacing profile for rule validation maps */
+}
+
+/* Premium Focus Controls */
+.input-box.focused {
+  border-color: #16a34a !important;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.12) !important;
+}
+
+.input-group.has-value .floating-label,
+.input-box.focused .floating-label {
+  color: #16a34a !important;
+}
+
+/* Redesigned Password Complexity Grid Component */
+.password-checklist {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  animation: elegantFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.rule-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  transition: all 0.25s ease;
+}
+
+.rule-item svg {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.rule-item span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Interactive Active/Inactive Validation States */
+.rule-item.valid {
+  color: #16a34a;
+}
+
+.rule-item.valid svg {
+  transform: scale(1.1);
+  color: #16a34a;
+}
+
+/* Primary Action Button overrides */
+.register-btn {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%) !important;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.25) !important;
+}
+
+.register-btn:hover:not(:disabled) {
+  box-shadow: 0 6px 22px rgba(22, 163, 74, 0.4) !important;
+}
+
+.register-btn:disabled {
+  background: #cbd5e1 !important;
+  color: #94a3b8 !important;
+  box-shadow: none !important;
+}
+
+/* Inline typography context */
+.register-link {
+  color: #16a34a !important;
+}
+
+.register-link:hover {
+  color: #15803d !important;
+}

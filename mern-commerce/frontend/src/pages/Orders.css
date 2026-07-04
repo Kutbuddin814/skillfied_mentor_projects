@@ -1,0 +1,358 @@
+/* Core Structural Layout Architecture Variables */
+:root {
+  --orders-bg: #0a0e17;
+  --orders-surface: #121824;
+  --orders-surface-elevated: #1a2333;
+  --orders-border: #222f47;
+  
+  --text-main: #f8fafc;
+  --text-sub: #94a3b8;
+  --text-dark-muted: #475569;
+  
+  --color-emerald: #10b981;
+  --color-amber: #f59e0b;
+  --color-crimson: #ef4444;
+  --color-blue: #3b82f6;
+  
+  --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Layout Setup Container */
+.orders-viewport {
+  min-height: 100vh;
+  background-color: var(--orders-bg);
+  padding: 40px;
+  box-sizing: border-box;
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Page Header Layout Blocks */
+.orders-dashboard-header {
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--orders-border);
+  padding-bottom: 24px;
+}
+
+.orders-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0 0 6px 0;
+  background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.orders-subtitle {
+  font-size: 14px;
+  color: var(--text-sub);
+  margin: 0;
+}
+
+/* Main Vertically Stacked Feed Container Flow */
+.orders-flow-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Modular Receipt Card Node Design */
+.order-receipt-card {
+  background-color: var(--orders-surface);
+  border: 1px solid var(--orders-border);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: border-color 0.25s var(--transition-smooth), box-shadow 0.25s var(--transition-smooth);
+}
+
+.order-receipt-card:hover {
+  border-color: rgba(148, 163, 184, 0.25);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+/* Metadata Bar Header */
+.receipt-meta-header {
+  background-color: rgba(26, 35, 51, 0.3);
+  border-bottom: 1px solid var(--orders-border);
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.meta-identity-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meta-label {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--text-dark-muted);
+  letter-spacing: 0.8px;
+}
+
+.meta-hash-value {
+  font-family: 'SFMono-Regular', Consolas, monospace;
+  font-size: 13.5px;
+  color: var(--text-main);
+  background-color: var(--orders-bg);
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--orders-border);
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta-metrics-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.metric-badge-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-sub);
+  background-color: rgba(10, 14, 23, 0.4);
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--orders-border);
+}
+
+.metric-icon {
+  color: var(--text-dark-muted);
+}
+
+/* Systemic Context Status Badging Logic */
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.1px;
+}
+
+.status-label-text {
+  line-height: 1;
+}
+
+/* Status Variations Mapping Matrix */
+.pill-status-pending, .pill-unpaid {
+  background-color: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  color: #fde68a;
+}
+
+.pill-status-processing {
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  color: #bfdbfe;
+}
+
+.pill-status-completed, .pill-paid {
+  background-color: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  color: #a7f3d0;
+}
+
+.pill-status-cancelled {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+}
+
+/* Main Inner Manifest Layout */
+.receipt-manifest-manifest {
+  padding: 24px;
+  border-bottom: 1px solid var(--orders-border);
+}
+
+.manifest-block-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-sub);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 16px 0;
+}
+
+.manifest-items-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: rgba(10, 14, 23, 0.3);
+  border-radius: 10px;
+  padding: 16px 20px;
+  border: 1px solid rgba(34, 47, 71, 0.6);
+}
+
+.manifest-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.item-identity-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-bullet-point {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--color-blue);
+  box-shadow: 0 0 6px var(--color-blue);
+}
+
+.item-name-string {
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.item-math-cell {
+  background-color: var(--orders-surface-elevated);
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--orders-border);
+}
+
+.math-multiplier {
+  font-family: 'SFMono-Regular', Consolas, monospace;
+  font-size: 12px;
+  color: var(--text-sub);
+  font-weight: 600;
+}
+
+/* Invoice Total Summary Footer Layout */
+.receipt-ledger-footer {
+  background-color: rgba(18, 24, 36, 0.5);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ledger-balance-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-sub);
+}
+
+.ledger-price-block {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.ledger-currency {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-sub);
+}
+
+.ledger-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: -0.5px;
+}
+
+/* System View State Fallback Panels */
+.orders-status-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 24px;
+  border-radius: 14px;
+  background-color: var(--orders-surface);
+  border: 1px dashed var(--orders-border);
+  max-width: 460px;
+  margin: 60px auto;
+}
+
+.panel-error { border-color: var(--color-crimson); color: #fca5a5; }
+.panel-error p { color: var(--text-sub); font-size: 14px; margin: 12px 0 20px 0; }
+
+.panel-empty h3 { font-size: 18px; margin: 16px 0 6px 0; color: var(--text-main); }
+.panel-empty p { font-size: 14px; color: var(--text-sub); margin: 0 0 20px 0; line-height: 1.5; }
+
+.retry-action-btn {
+  background-color: var(--orders-surface-elevated);
+  border: 1px solid var(--orders-border);
+  color: var(--text-main);
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.retry-action-btn:hover {
+  background-color: var(--orders-border);
+  border-color: var(--text-sub);
+}
+
+/* Skeleton Loading Layer Animations */
+.skeleton-order-card {
+  height: 180px;
+  background-color: var(--orders-surface);
+  border: 1px solid var(--orders-border);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.skeleton-meta-row { width: 40%; height: 20px; background-color: var(--orders-surface-elevated); border-radius: 6px; }
+.skeleton-items-box { width: 100%; height: 50px; background-color: var(--orders-surface-elevated); border-radius: 8px; }
+.skeleton-footer-row { width: 25%; height: 24px; background-color: var(--orders-surface-elevated); border-radius: 6px; margin-left: auto; }
+
+.flash-pulse {
+  animation: pulseTransition 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseTransition {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; background-color: #1d293d; }
+}
+
+/* Screen Size Media Breakpoints Queries */
+@media (max-width: 640px) {
+  .orders-viewport { padding: 24px; }
+  .receipt-meta-header { flex-direction: column; align-items: flex-start; }
+  .meta-metrics-group { width: 100%; justify-content: flex-start; }
+  .meta-hash-value { max-width: 100%; width: 100%; }
+}
